@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flex</title>
+    <style>
+        .main-container {
+            display: flex;
+        }
+        .container {
+            background-color: slateblue;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 10px;
+        }
+        @media screen and (max-width: 576px) {
+           .main-container{
+            flex-direction: column;
+           }
+        }
+    </style>
+</head>
+<body>
+    <h2>Responsive Flexbox Example</h2>
+
+    <div class="main-container">
+        <div class="container">
+        <h3>First box</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt molestiae, optio ad possimus eligendi pariatur harum, iure neque commodi, ratione quis nemo quasi quaerat. Doloribus, perspiciatis? Eum officia doloribus quibusdam.</p>
+    </div>
+    <div class="container">
+        <h3>Second box</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt molestiae, optio ad possimus eligendi pariatur harum, iure neque commodi, ratione quis nemo quasi quaerat. Doloribus, perspiciatis? Eum officia doloribus quibusdam.</p>
+    </div>
+    </div>
+    
+</body>
+</html>
